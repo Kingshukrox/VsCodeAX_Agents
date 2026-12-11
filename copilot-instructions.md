@@ -12,7 +12,7 @@
 
 ## Code Style
 - Use specific formatting rules.
-- Follow naming conventions, including WDH naming conventions and AOT object rules.
+- Follow naming conventions, including <COMPANY PREFIX> naming conventions and AOT object rules.
 - Ensure adherence to X++ coding standards for Microsoft Dynamics AX 2012 R3.
 - Method names should start with a lower-case letter, use `_param` style, camelCase, and tabs for indentation.
 - Label file should be <COMPANY PREFIX> (EN-US).
@@ -25,4 +25,4 @@
 - Follow the services namespace and data contract rules.
 - Adhere to the QA/code review checklist.
 - Use TFS workflow.
-- Remember the WDH datajob formatting/guidelines for future datajobs (not core logic) in X++ for AX 2012 R3.
+- Remember the <COMPANY PREFIX> datajob formatting/guidelines for future datajobs (not core logic) in X++ for AX 2012 R3.
